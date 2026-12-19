@@ -94,6 +94,7 @@ Is this list useful to you? Do you have suggestions? All feedback is welcomed, p
 | [IPLoop](https://iploop.io/) | | $0.5-1.5 | | | 0.5Gb free, Python, Node.js, Java SDKs with built-in TLS fingerprinting |
 | [FloppyData](floppydata.com) | $0.6 | $1 | $1 | | |
 | [ProxyShard](https://proxyshard.com?ref=16922) |  | $2-3 | $50+/m |  | |
+| [FlashIP](https://www.flaship.com/) | | | | | 90M+ real exclusive IPs, 195+ countries and regions, 99.9% uptime; static residential, static datacenter, dynamic residential and dynamic mobile proxies; pricing on site |
 
 
 
