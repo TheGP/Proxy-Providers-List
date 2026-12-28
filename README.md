@@ -94,6 +94,7 @@ Is this list useful to you? Do you have suggestions? All feedback is welcomed, p
 | [IPLoop](https://iploop.io/) | | $0.5-1.5 | | | 0.5Gb free, Python, Node.js, Java SDKs with built-in TLS fingerprinting |
 | [FloppyData](floppydata.com) | $0.6 | $1 | $1 | | |
 | [ProxyShard](https://proxyshard.com?ref=16922) |  | $2-3 | $50+/m |  | |
+| [GeckoProxies](https://geckoproxies.com/) | | $1.5 | $3 | 1GB | ISP $0.4 (USA or EU) |
 
 
 
